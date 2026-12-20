@@ -134,8 +134,25 @@ A beginner-focused learning initiative helping people explore technology through
 
 ### 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehdi-Abbas-Arduino&bg_color=0D1117&color=E6EDF3&line=D4AF37&point=F0C674&area=true&hide_border=true" width="100%" />
+<!-- CONTRIBUTION GRAPH -->
 
+<h2 align="center">📈 Contribution Graph</h2>
+
+<p align="center">
+  <i>A snapshot of my recent coding activity.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mehdi-Abbas-Arduino">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mehdi-Abbas-Arduino&bg_color=0d1117&color=ffffff&line=D4AF37&point=FFD700&area=true&hide_border=true&custom_title=My%20GitHub%20Activity&radius=8"
+      alt="Mehdi's GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
+</p>
+
+---
 ---
 
 ## 🤝 Let's Connect!
