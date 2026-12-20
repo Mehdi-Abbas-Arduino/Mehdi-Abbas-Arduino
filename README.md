@@ -134,23 +134,32 @@ A beginner-focused learning initiative helping people explore technology through
 
 ### 📈 Contribution Graph
 
-<!-- CONTRIBUTION GRAPH -->
 
-<h2 align="center">📈 Contribution Graph</h2>
+<!-- GITHUB CONTRIBUTION ACTIVITY -->
+
+<h2 align="center">📈 GitHub Activity</h2>
 
 <p align="center">
-  <i>A snapshot of my recent coding activity.</i>
+  <i>Consistency over intensity. Building something every day.</i>
 </p>
 
 <p align="center">
   <a href="https://github.com/Mehdi-Abbas-Arduino">
     <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mehdi-Abbas-Arduino&bg_color=0d1117&color=ffffff&line=D4AF37&point=FFD700&area=true&hide_border=true&custom_title=My%20GitHub%20Activity&radius=8"
-      alt="Mehdi's GitHub Activity Graph"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mehdi-Abbas-Arduino&bg_color=0d1117&color=ffffff&line=D4AF37&point=FFD700&area=true&area_color=6B5318&hide_border=true&custom_title=My%20Last%2030%20Days%20of%20Coding&days=30&height=350&radius=8&grid=true"
+      alt="GitHub activity over the last 30 days"
       width="100%"
     />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/Mehdi-Abbas-Arduino?tab=overview">
+    <b>Explore my contribution calendar →</b>
+  </a>
+</p>
+
+---
 
 ---
 ---
