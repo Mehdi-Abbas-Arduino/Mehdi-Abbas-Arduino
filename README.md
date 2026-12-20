@@ -1,44 +1,155 @@
-# 👋 Hello, I'm [Mehdi Abbas] 
 
-![Data Scientist](https://img.shields.io/badge/Data%20Scientist-%E2%9C%94%EF%B8%8F-blue)
-![Python](https://img.shields.io/badge/Python-%E2%9C%94%EF%B8%8F-yellow)
-![Pandas](https://img.shields.io/badge/Pandas-%E2%9C%94%EF%B8%8F-purple)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%E2%9C%94%EF%B8%8F-orange)
-![PyTorch](https://img.shields.io/badge/PyTorch-%E2%9C%94%EF%B8%8F-red)
-![NumPy](https://img.shields.io/badge/NumPy-%E2%9C%94%EF%B8%8F-blueviolet)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-%E2%9C%94%EF%B8%8F-green)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%E2%9C%94%EF%B8%8F-orange)
+<div align="center">
 
-### 🧠 About Me
+# Hey, I'm Mehdi Abbas 👋
 
-I am a passionate Data Scientist with experience in building and deploying machine learning models using Python and its powerful libraries. My expertise includes data manipulation, visualization, and deep learning, enabling me to solve complex problems and drive insights from data.
+### Computer Engineering Student | AI & ML Explorer | Builder
 
-### 🚀 Skills
+<img src="https://img.shields.io/badge/Habib_University-HU'30-D4AF37?style=for-the-badge&labelColor=0D1117">
+<img src="https://img.shields.io/badge/70%25-Merit_Scholarship-D4AF37?style=for-the-badge&labelColor=0D1117">
 
-- **Programming Languages:** Python
-- **Libraries & Frameworks:** Pandas, Matplotlib, PyTorch, NumPy, Scikit-learn, TensorFlow
-- **Data Visualization:** Creating insightful visualizations using Matplotlib and Seaborn
-- **Machine Learning:** Developing predictive models with Scikit-learn and deep learning models with PyTorch and TensorFlow
+**Learning by building. Exploring by experimenting. Growing through open source.**
 
-### 📊 Projects
+[Portfolio](https://mehdiabbasportfolio.netlify.app/) •
+[LinkedIn](https://www.linkedin.com/in/mehdi-abbas-102977248/) •
+[LeetCode](https://leetcode.com/u/Mehdi-Abbas/) •
+[GitHub](https://github.com/Mehdi-Abbas-Arduino)
 
-- **[Project 1: Predictive Analytics](https://github.com/yourusername/project1)**
-  - Developed a predictive model to forecast sales using time series analysis and machine learning techniques.
-  
-- **[Project 2: Image Classification with Deep Learning](https://github.com/yourusername/project2)**
-  - Implemented an image classification model using Convolutional Neural Networks (CNNs) in PyTorch.
+</div>
 
-- **[Project 3: Data Visualization Dashboard](https://github.com/yourusername/project3)**
-  - Created an interactive dashboard for data visualization using Matplotlib and Streamlit.
+---
 
-### 📫 Let's Connect
+## 👨‍💻 About Me
 
-- **Email:** askmehdiabbas@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/mehdi-abbas-102977248/
-- **GitHub:** https://github.com/Mehdi-Abbas-Arduino
+I'm a Computer Engineering student at Habib University, interested in the intersection of software, artificial intelligence, data, and hardware.
 
-### 🎨 Fun Fact
-I also enjoy playing futsal during my free time!
+- 🎓 Computer Engineering, Habib University (HU'30).
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Working with Python, SQL, and C++.
+- 🔌 Interested in embedded systems, electronics, and automation.
+- 🌱 Currently strengthening my Data Structures & Algorithms foundations.
+- 🤝 Always interested in meaningful collaborations and open-source projects.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mehdi-Abbas-Arduino&show_icons=true&theme=radical)
+I believe the best way to learn technology is to build something with it.
 
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,arduino,raspberrypi,git,github,vscode" />
+
+</div>
+
+<div align="center">
+
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=D4AF37)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=D4AF37)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=D4AF37)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge&logo=plotly&logoColor=D4AF37)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=D4AF37)
+![Power BI](https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=D4AF37)
+![MicroPython](https://img.shields.io/badge/MicroPython-0D1117?style=for-the-badge&logo=micropython&logoColor=D4AF37)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌫️ Pakistan Air Quality Index
+
+A Python desktop application exploring Pakistan's air quality through live weather data, historical observations, the US EPA 2024 PM2.5 AQI methodology, and K-Means clustering experiments.
+
+**Tech:** Python, CustomTkinter, Open-Meteo, Pandas, Scikit-learn
+
+[Explore Repository →](https://github.com/Mehdi-Abbas-Arduino/Pakistan-Air-Quality-Index-CT-Semster-End-Project-)
+
+</td>
+<td width="50%">
+
+### 🅿️ Smart Parking System
+
+A connected parking prototype using Raspberry Pi Pico W and MicroPython. Features automated gate control, vehicle detection, OLED status display, and a Wi-Fi booking dashboard.
+
+**Tech:** Raspberry Pi Pico W, MicroPython, Ultrasonic and IR sensors, Servo, OLED
+
+[Explore Repository →](https://github.com/Mehdi-Abbas-Arduino/IECE-Project)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ☀️ Dual-Axis Solar Tracker
+
+An in-progress project to develop an automated solar tracker that adjusts a panel horizontally and vertically based on light intensity.
+
+**Planned Tech:** Arduino Uno, 4 LDR sensors, 2 servo motors, solar panel.
+
+**Status:** In Progress
+
+</td>
+<td width="50%">
+
+### 🌱 ByteBorn
+
+A beginner-focused learning initiative helping people explore technology through practical learning in programming, databases, Linux, and data skills.
+
+**Focus:** Learn. Build. Grow.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚡ Recent GitHub Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<div align="center">
+
+[See all my repositories →](https://github.com/Mehdi-Abbas-Arduino?tab=repositories)
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mehdi-Abbas-Arduino&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4AF37&icon_color=F0C674&text_color=E6EDF3&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mehdi-Abbas-Arduino&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4AF37&text_color=E6EDF3" />
+
+</div>
+
+### 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mehdi-Abbas-Arduino&bg_color=0D1117&color=E6EDF3&line=D4AF37&point=F0C674&area=true&hide_border=true" width="100%" />
+
+---
+
+## 🤝 Let's Connect!
+
+Have an interesting idea, want to collaborate, or just talk about technology?
+
+Feel free to reach out. I'm always happy to connect with fellow learners and developers.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mehdi-abbas-102977248/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-D4AF37?style=for-the-badge&logo=googlechrome)](https://mehdiabbasportfolio.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Mehdi-Abbas-Arduino)
+
+⭐ Thanks for visiting my profile!
+
+</div>
